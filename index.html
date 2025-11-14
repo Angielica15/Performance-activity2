@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url(https://images.pexels.com/photos/28559715/pexels-photo-28559715.jpeg);
+            background-size: cover;
+            background-repeat: no-repeat;
+            margin: 0;
+            padding: 40px;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 28px;
+            margin-top: 20px;
+        }
+
+        h2, h3 {
+            margin-left: 40px;
+            font-weight: bold;
+        }
+
+        form {
+            background-color: #f2a65a;
+            padding: 25px;
+            width: 400px;
+            margin:  auto;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.3);
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+             }
+
+        input[type="radio"], 
+        input[type="checkbox"] {
+            width: auto;
+
+        }
+
+        .section-title {
+            margin-bottom: 5px;
+            margin-top: 15px;
+            font-size: 18px;
+            font-weight: bold;
+            }
+
+        input[type="submit"] {
+            width: 100%;
+            padding: 12px;
+            font-size: 16px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #45a049;
+        }
+    </style>
+
+</head>
+<body>
+
+<h2>ANGIELICA BULANON & 10- MAKA DIYOS</h2>
+<h3>PERFORMANCE ACTIVITY 2</h3>
+
+<h1>Student Registration Form</h1>
+
+<form action="">
+    <label for="fname">First Name:</label>
+    <input type="text" id="fname" name="fname">
+
+    <label for="lname">Last Name:</label>
+    <input type="text" id="lname" name="lname">
+
+    <label for="email">Email Address:</label>
+    <input type="email" id="email" name="email">
+
+    <div class="section-title">Select Your Section:</div>
+    <select name="section" id="section">
+        <option value="A">Section A</option>
+        <option value="B">Section B</option>
+        <option value="C">Section C</option>
+        <option value="D">Section D</option>
+    </select>
+
+    <div class="section-title">Select Your Grade Level:</div>
+    <input type="radio" id="g7" name="grade" value="Grade 7">
+    <label for="g7">Grade 7</label><br>
+
+    <input type="radio" id="g8" name="grade" value="Grade 8">
+    <label for="g8">Grade 8</label><br>
+
+    <input type="radio" id="g9" name="grade" value="Grade 9">
+    <label for="g9">Grade 9</label><br>
+
+    <input type="radio" id="g10" name="grade" value="Grade 10">
+    <label for="g10">Grade 10</label><br>
+
+    <div class="section-title">Clubs You Want to Join:</div>
+    <input type="checkbox" id="ict" name="clubs" value="ICT">
+    <label for="ict">ICT Club</label><br>
+
+    <input type="checkbox" id="arts" name="clubs" value="Arts">
+    <label for="arts">Arts Club</label><br>
+
+    <input type="checkbox" id="sports" name="clubs" value="Sports">
+    <label for="sports">Sports Club</label><br>
+
+    <div class="section-title">Short Introduction:</div>
+    <textarea name="intro" rows="4" placeholder="Tell us something about yourself..."></textarea>
+
+    <input type="submit" value="Register">
+</form>
+
+</body>
+</html>
